@@ -1,7 +1,7 @@
 apiVersion: v1
 kind: Namespace
-metadata:
-  name: nimc-demo
+metadata: 
+  name: neks-demo
   labels:
-    name: nimc-demo
-    environment: training
+    name: neks-demo
+    enviroment: production
